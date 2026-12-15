@@ -1,8 +1,8 @@
 """Exact minimum vertex cover sizes for batches of undirected graphs.
 
-Revision: added this module summary during packaging; the solver
-itself is unchanged. Components are solved as maximum independent
-sets by the exact method that fits each component's shape.
+Components are solved as maximum independent sets by the exact
+method that fits each component's shape; the README carries the
+live reward badge for this entry.
 """
 
 import os
